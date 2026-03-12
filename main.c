@@ -80,15 +80,12 @@ int main(void)
 
     while(1)
      {
-    //     TIM_SetCompare1(TIM1, 100);
-    //     TIM_SetCompare2(TIM1, 400);
-    //     TIM_SetCompare3(TIM1, 900);
-    //     Delay_Ms(1000);
+ 
 
         TIM_SetCompare1(TIM1, 0);
         TIM_SetCompare2(TIM1, 0);
         TIM_SetCompare3(TIM1, 0);
-        Delay_Ms(1000);
+     
     
         for (uint16_t i = 0; i<1000; i ++) {
           TIM_SetCompare1(TIM1,i); 
